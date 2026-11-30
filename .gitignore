@@ -1,0 +1,34 @@
+# secrets
+.env
+.env.local
+# python
+__pycache__/
+venv/
+.venv/
+ai-service/chroma_data/
+# node
+web/node_modules/
+web/.next/
+# os
+.DS_Store
+Thumbs.db
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.next/
+out/
+dist/
+build/
+chroma_data/
+*.sqlite3
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+*.bak
+*.pem
+*.key
+.vscode/
