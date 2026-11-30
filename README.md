@@ -18,6 +18,17 @@ data dictionary, SQL and vector DB implementation, architecture, screenshots, te
 
 ---
 
+## Team Members
+
+| Name | SRN |
+|---|---|
+| Abhiram | PES1UG24CS232 |
+| Vamsi | PES1UG24CS201 |
+
+Developed collaboratively as part of the Database Management Systems (DBMS) course, Department of Computer Science and Engineering, PES University.
+
+---
+
 ## 1. Requirements (Windows, macOS or Linux)
 
 * **MySQL 8.0** (Server running, you know the root password)
